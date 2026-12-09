@@ -1,0 +1,45 @@
+NovaTech Solutions — IT Security Policy
+=======================================
+
+Password Requirements
+---------------------
+All NovaTech accounts must use passwords that are at least 12 characters long
+and include a mix of letters, numbers, and symbols. Employees must enable
+multi-factor authentication (MFA) on all company systems that support it.
+Password reuse across personal and company accounts is prohibited.
+
+Device Security
+---------------
+Company laptops must have disk encryption enabled and endpoint protection
+software installed. Employees may not disable security software.
+Personal devices may access company email only through the approved
+mobile device management (MDM) profile. Unmanaged personal laptops may not
+be used to access production systems.
+
+Data Handling
+-------------
+Customer data and internal confidential documents must not be stored on
+personal cloud drives such as personal Google Drive or Dropbox accounts.
+Approved storage locations are NovaTech Google Drive, Notion, and GitHub
+Enterprise. Employees must not send customer data to personal email addresses.
+
+Incident Reporting
+------------------
+Suspected security incidents must be reported to security@novatech.example
+within 1 hour of discovery. Examples of incidents include lost devices,
+suspicious login alerts, phishing emails that were clicked, and accidental
+exposure of customer data.
+
+Phishing and Suspicious Messages
+--------------------------------
+Employees should not click links in unexpected emails. Suspicious messages
+should be forwarded to security@novatech.example and then deleted.
+NovaTech runs quarterly phishing simulations. Employees who fail a simulation
+must complete a short security refresher within 7 days.
+
+Software Installation
+---------------------
+Employees may not install unapproved software on company devices.
+Requests for new tools should be submitted through the IT Service Desk.
+Open-source tools used in engineering must be reviewed by Security before
+production use if they handle customer data.

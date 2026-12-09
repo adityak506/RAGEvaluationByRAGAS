@@ -1,0 +1,15 @@
+.env
+.venv/
+venv/
+adityaenv/
+__pycache__/
+*.pyc
+.chroma/
+chroma_db/
+faiss_db/
+evaluation_results.csv
+.DS_Store
+*.egg-info/
+.pytest_cache/
+.streamlit/secrets.toml
+.RAGAS-NOTES-Doc.docx

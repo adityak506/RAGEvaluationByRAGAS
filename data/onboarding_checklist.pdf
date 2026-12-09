@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+2 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [2 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 415 >>
+stream
+BT
+/F1 12 Tf
+50 750 Td
+(NovaTech Solutions - New Hire Onboarding Checklist) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(Day 1: Complete HR paperwork, set up MFA, meet your manager.) Tj
+0 -18 Td
+(Week 1: Finish security awareness course and read the handbook.) Tj
+0 -18 Td
+(First 30 Days: Draft 30-60-90 goals with your manager.) Tj
+0 -18 Td
+(People Ops: people@novatech.example) Tj
+0 -18 Td
+(IT Help: ithelp@novatech.example) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000184 00000 n 
+0000000241 00000 n 
+0000000707 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+777
+%%EOF

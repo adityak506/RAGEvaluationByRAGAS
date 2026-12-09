@@ -1,0 +1,3 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}\\adityaenv\\Scripts\\python.exe"
+}

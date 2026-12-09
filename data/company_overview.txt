@@ -1,0 +1,47 @@
+NovaTech Solutions — Company Overview
+=====================================
+
+About NovaTech Solutions
+------------------------
+NovaTech Solutions is a fictional mid-size software company founded in 2014.
+The company builds cloud productivity tools for small and medium businesses.
+NovaTech is headquartered in Austin, Texas, and also maintains regional offices
+in Denver, Colorado and Portland, Oregon.
+
+Mission
+-------
+NovaTech's mission is to help growing businesses work smarter through simple,
+reliable software. The company values clarity, customer empathy, and continuous
+learning.
+
+Leadership
+----------
+- CEO: Maya Chen
+- CTO: Jordan Blake
+- Head of People Operations: Priya Nair
+- Head of Customer Success: Sam Ortiz
+
+Company Size and Structure
+--------------------------
+As of January 2026, NovaTech employs approximately 420 people across product,
+engineering, sales, customer success, people operations, and finance.
+Employees are organized into cross-functional product teams called "pods."
+Each pod typically includes engineers, a product manager, a designer, and a
+customer success partner.
+
+Work Schedule
+-------------
+NovaTech's standard business hours are Monday through Friday, 9:00 AM to
+5:30 PM local time. Core collaboration hours for all employees are
+11:00 AM to 3:00 PM Central Time. Employees are expected to be available
+for meetings during core collaboration hours unless they have approved
+time off.
+
+Office Locations
+----------------
+- Austin HQ: 1200 Congress Avenue, Austin, TX 78701
+- Denver Office: 1600 Blake Street, Denver, CO 80202
+- Portland Office: 888 SW 5th Avenue, Portland, OR 97204
+
+Visitors must sign in at reception and wear a visitor badge at all times.
+Employees should escort visitors while they are on company premises.

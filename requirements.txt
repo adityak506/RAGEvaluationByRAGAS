@@ -1,0 +1,29 @@
+# Core RAG stack (pinned to LangChain 0.3.x for RAGAS 0.4.x compatibility)
+# Note: langchain-community 0.4+ removed VertexAI modules that ragas 0.4.3 still imports.
+langchain>=0.3.14,<0.4.0
+langchain-core>=0.3.0,<0.4.0
+langchain-openai>=0.3.0,<0.4.0
+langchain-community>=0.3.0,<0.4.0
+langchain-text-splitters>=0.3.0,<0.4.0
+langchain-chroma>=0.2.0,<0.3.0
+
+# Local vector store
+chromadb>=0.5.0,<1.1.0
+faiss-cpu>=1.8.0
+
+# Document loaders
+pypdf>=5.0.0
+python-docx>=1.0.0
+docx2txt>=0.8
+
+# UI
+streamlit>=1.40.0
+
+# Evaluation
+ragas>=0.2.0,<0.5.0
+datasets>=2.14.0
+pandas>=2.0.0
+
+# Config
+python-dotenv>=1.0.0
+openai>=1.40.0,<2.0.0

@@ -1,0 +1,52 @@
+NovaTech Solutions — Code of Conduct
+====================================
+
+Purpose
+-------
+This Code of Conduct describes how NovaTech employees are expected to treat
+colleagues, customers, and partners. All employees, contractors, and interns
+must follow this policy.
+
+Respectful Workplace
+--------------------
+NovaTech does not tolerate harassment, discrimination, or bullying based on
+race, color, religion, gender, gender identity, sexual orientation, age,
+disability, national origin, or any other protected characteristic.
+Employees should speak up if they experience or witness inappropriate behavior.
+
+Conflicts of Interest
+---------------------
+Employees must disclose potential conflicts of interest to their manager and
+People Operations. Examples include owning a significant stake in a competitor,
+hiring a close relative into one's reporting chain, or accepting personal gifts
+worth more than $75 from a vendor.
+
+Gifts and Entertainment
+-----------------------
+Employees may accept promotional items of nominal value and reasonable
+business meals. Cash gifts are never allowed. Any gift valued above $75
+must be declined or reported to People Operations for approval.
+
+Reporting Concerns
+------------------
+Employees can report concerns to:
+1. Their direct manager
+2. People Operations at people@novatech.example
+3. The anonymous ethics hotline at ethics.novatech.example
+
+NovaTech prohibits retaliation against anyone who reports a concern in good
+faith. Investigations are handled confidentially to the extent possible.
+
+Customer Communications
+-----------------------
+Employees must be honest and professional in all customer communications.
+Product limitations should not be misrepresented. Customer commitments that
+require engineering effort must be confirmed with the relevant product manager
+before being promised.
+
+Social Media
+------------
+Employees may discuss their work at NovaTech on social media but must not
+share confidential product roadmaps, unreleased features, customer names,
+or internal financial information. Personal opinions should be clearly
+identified as personal and not as official company statements.
